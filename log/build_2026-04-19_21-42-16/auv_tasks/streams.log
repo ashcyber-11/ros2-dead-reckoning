@@ -1,0 +1,76 @@
+[1.548s] Invoking command in '/home/ashwina/ros2_ws/src/auv_tasks': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ashwina/ros2_ws/build/auv_tasks/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auv_tasks build --build-base /home/ashwina/ros2_ws/build/auv_tasks/build install --record /home/ashwina/ros2_ws/build/auv_tasks/install.log --install-scripts $base/lib/auv_tasks --single-version-externally-managed install_data
+[1.801s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[1.801s] !!
+[1.801s] 
+[1.801s]         ********************************************************************************
+[1.801s]         Usage of dash-separated 'script-dir' will not be supported in future
+[1.801s]         versions. Please use the underscore name 'script_dir' instead.
+[1.802s] 
+[1.802s]         This deprecation is overdue, please update your project and remove deprecated
+[1.802s]         calls to avoid build errors in the future.
+[1.802s] 
+[1.802s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[1.802s]         ********************************************************************************
+[1.802s] 
+[1.803s] !!
+[1.803s]   opt = self.warn_dash_deprecation(opt, section)
+[2.071s] running egg_info
+[2.072s] creating ../../build/auv_tasks/auv_tasks.egg-info
+[2.112s] writing ../../build/auv_tasks/auv_tasks.egg-info/PKG-INFO
+[2.113s] writing dependency_links to ../../build/auv_tasks/auv_tasks.egg-info/dependency_links.txt
+[2.113s] writing entry points to ../../build/auv_tasks/auv_tasks.egg-info/entry_points.txt
+[2.113s] writing requirements to ../../build/auv_tasks/auv_tasks.egg-info/requires.txt
+[2.114s] writing top-level names to ../../build/auv_tasks/auv_tasks.egg-info/top_level.txt
+[2.114s] writing manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+[2.188s] reading manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+[2.192s] writing manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+[2.192s] running build
+[2.192s] running build_py
+[2.193s] creating /home/ashwina/ros2_ws/build/auv_tasks/build
+[2.193s] creating /home/ashwina/ros2_ws/build/auv_tasks/build/lib
+[2.193s] creating /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.193s] copying auv_tasks/service_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.194s] copying auv_tasks/output_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.194s] copying auv_tasks/chat_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.194s] copying auv_tasks/commander_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.194s] copying auv_tasks/publisher_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.195s] copying auv_tasks/processor_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.195s] copying auv_tasks/navigator_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.195s] copying auv_tasks/client_node.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.196s] copying auv_tasks/__init__.py -> /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks
+[2.196s] running install
+[2.208s] running install_lib
+[2.240s] creating /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.240s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/service_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.241s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/output_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.242s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/chat_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.242s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/commander_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.243s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/publisher_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.243s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/processor_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.243s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/navigator_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.243s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/client_node.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.243s] copying /home/ashwina/ros2_ws/build/auv_tasks/build/lib/auv_tasks/__init__.py -> /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks
+[2.244s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/service_node.py to service_node.cpython-312.pyc
+[2.244s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/output_node.py to output_node.cpython-312.pyc
+[2.245s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/chat_node.py to chat_node.cpython-312.pyc
+[2.247s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/commander_node.py to commander_node.cpython-312.pyc
+[2.248s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/publisher_node.py to publisher_node.cpython-312.pyc
+[2.249s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/processor_node.py to processor_node.cpython-312.pyc
+[2.250s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/navigator_node.py to navigator_node.cpython-312.pyc
+[2.253s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/client_node.py to client_node.cpython-312.pyc
+[2.257s] byte-compiling /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks/__init__.py to __init__.cpython-312.pyc
+[2.257s] running install_data
+[2.258s] creating /home/ashwina/ros2_ws/install/auv_tasks/share/ament_index
+[2.258s] creating /home/ashwina/ros2_ws/install/auv_tasks/share/ament_index/resource_index
+[2.258s] creating /home/ashwina/ros2_ws/install/auv_tasks/share/ament_index/resource_index/packages
+[2.258s] copying resource/auv_tasks -> /home/ashwina/ros2_ws/install/auv_tasks/share/ament_index/resource_index/packages
+[2.259s] copying package.xml -> /home/ashwina/ros2_ws/install/auv_tasks/share/auv_tasks
+[2.259s] creating /home/ashwina/ros2_ws/install/auv_tasks/share/auv_tasks/msg
+[2.259s] copying msg/BotPose.msg -> /home/ashwina/ros2_ws/install/auv_tasks/share/auv_tasks/msg
+[2.259s] running install_egg_info
+[2.301s] Copying ../../build/auv_tasks/auv_tasks.egg-info to /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks-0.0.0-py3.12.egg-info
+[2.304s] running install_scripts
+[2.555s] Installing commander_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+[2.555s] Installing navigator_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+[2.557s] writing list of installed files to '/home/ashwina/ros2_ws/build/auv_tasks/install.log'
+[2.603s] Invoked command in '/home/ashwina/ros2_ws/src/auv_tasks' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ashwina/ros2_ws/build/auv_tasks/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auv_tasks build --build-base /home/ashwina/ros2_ws/build/auv_tasks/build install --record /home/ashwina/ros2_ws/build/auv_tasks/install.log --install-scripts $base/lib/auv_tasks --single-version-externally-managed install_data

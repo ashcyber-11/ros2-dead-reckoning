@@ -1,0 +1,37 @@
+[1.438s] Invoking command in '/home/ashwina/ros2_ws/src/auv_tasks': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ashwina/ros2_ws/build/auv_tasks/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auv_tasks build --build-base /home/ashwina/ros2_ws/build/auv_tasks/build install --record /home/ashwina/ros2_ws/build/auv_tasks/install.log --install-scripts $base/lib/auv_tasks --single-version-externally-managed install_data
+[1.704s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[1.705s] !!
+[1.705s] 
+[1.706s]         ********************************************************************************
+[1.707s]         Usage of dash-separated 'script-dir' will not be supported in future
+[1.707s]         versions. Please use the underscore name 'script_dir' instead.
+[1.708s] 
+[1.708s]         This deprecation is overdue, please update your project and remove deprecated
+[1.708s]         calls to avoid build errors in the future.
+[1.709s] 
+[1.709s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[1.709s]         ********************************************************************************
+[1.710s] 
+[1.710s] !!
+[1.711s]   opt = self.warn_dash_deprecation(opt, section)
+[2.012s] running egg_info
+[2.059s] writing ../../build/auv_tasks/auv_tasks.egg-info/PKG-INFO
+[2.059s] writing dependency_links to ../../build/auv_tasks/auv_tasks.egg-info/dependency_links.txt
+[2.059s] writing entry points to ../../build/auv_tasks/auv_tasks.egg-info/entry_points.txt
+[2.060s] writing requirements to ../../build/auv_tasks/auv_tasks.egg-info/requires.txt
+[2.060s] writing top-level names to ../../build/auv_tasks/auv_tasks.egg-info/top_level.txt
+[2.160s] reading manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+[2.162s] writing manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+[2.164s] running build
+[2.164s] running build_py
+[2.167s] running install
+[2.198s] running install_lib
+[2.239s] running install_data
+[2.240s] running install_egg_info
+[2.315s] removing '/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks-0.0.0-py3.12.egg-info' (and everything under it)
+[2.315s] Copying ../../build/auv_tasks/auv_tasks.egg-info to /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks-0.0.0-py3.12.egg-info
+[2.318s] running install_scripts
+[2.635s] Installing commander_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+[2.636s] Installing navigator_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+[2.637s] writing list of installed files to '/home/ashwina/ros2_ws/build/auv_tasks/install.log'
+[2.699s] Invoked command in '/home/ashwina/ros2_ws/src/auv_tasks' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ashwina/ros2_ws/build/auv_tasks/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auv_tasks build --build-base /home/ashwina/ros2_ws/build/auv_tasks/build install --record /home/ashwina/ros2_ws/build/auv_tasks/install.log --install-scripts $base/lib/auv_tasks --single-version-externally-managed install_data

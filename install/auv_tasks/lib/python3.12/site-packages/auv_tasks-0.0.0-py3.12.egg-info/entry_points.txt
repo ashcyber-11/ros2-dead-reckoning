@@ -1,0 +1,3 @@
+[console_scripts]
+commander_node = auv_tasks.commander_node:main
+navigator_node = auv_tasks.navigator_node:main

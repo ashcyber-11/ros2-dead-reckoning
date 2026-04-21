@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/auv_tasks/auv_tasks.egg-info/PKG-INFO
+writing dependency_links to ../../build/auv_tasks/auv_tasks.egg-info/dependency_links.txt
+writing entry points to ../../build/auv_tasks/auv_tasks.egg-info/entry_points.txt
+writing requirements to ../../build/auv_tasks/auv_tasks.egg-info/requires.txt
+writing top-level names to ../../build/auv_tasks/auv_tasks.egg-info/top_level.txt
+reading manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+writing manifest file '../../build/auv_tasks/auv_tasks.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/auv_tasks/auv_tasks.egg-info to /home/ashwina/ros2_ws/install/auv_tasks/lib/python3.12/site-packages/auv_tasks-0.0.0-py3.12.egg-info
+running install_scripts
+Installing commander_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+Installing navigator_node script to /home/ashwina/ros2_ws/install/auv_tasks/lib/auv_tasks
+writing list of installed files to '/home/ashwina/ros2_ws/build/auv_tasks/install.log'
